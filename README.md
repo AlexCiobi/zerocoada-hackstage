@@ -13,7 +13,7 @@ At big festivals (Beach Please, NIBIRU) people lose hours in queues at bars, foo
 | **Demo app** for festival-goers (open on a phone) | **https://zerocoada-demo.vercel.app** |
 | **Organizer panel** | **https://zerocoada-panou-demo.vercel.app** |
 
-Also: [3D map](https://zerocoada-map-demo.vercel.app) · [API example](https://zerocoada-api-demo.vercel.app/api/acasa) · [presentation](https://zerocoada-prezentare.vercel.app)
+Also: [demo video](https://youtu.be/ujxadkqLRnI) · [3D map](https://zerocoada-map-demo.vercel.app) · [API example](https://zerocoada-api-demo.vercel.app/api/acasa) · [presentation](https://zerocoada-prezentare.vercel.app)
 
 The demo runs on a simulated festival day: 60,000 people, live queues, real train and bus departures.
 
