@@ -2,6 +2,8 @@
 
 **HACKSTAGE 2026 · Team quantex · Table N79**
 
+> **Why this repo is new:** during the hackathon all four of us worked in a private repo (272 commits from the whole team). This public repo is a clean copy of the final code from it, made at the end for the jury, without keys or internal notes.
+
 At big festivals (Beach Please, NIBIRU) people lose hours in queues at bars, food, toilets and top-up points, and again at the station when they try to leave. ZeroCoadă tells every festival-goer where they get what they want the fastest (walk + queue on arrival + preparation), gets them home without waiting hours, and shows the organizer where the festival will jam before it jams.
 
 ## Try it
