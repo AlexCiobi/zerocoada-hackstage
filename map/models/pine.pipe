@@ -1,0 +1,6 @@
+units("m")
+trunk = cyl(0.18,2.0,segs=8) | move(0,0,1.0) | mat("bark", color=(0.22,0.16,0.12), roughness=0.95)
+c1 = cone(1.75,0.25,2.1,segs=10) | move(0,0,2.05) | mat("pine", color=(0.2,0.42,0.26), roughness=0.9)
+c2 = cone(1.4,0.2,1.9,segs=10) | move(0,0,3.25) | rot(0,0,18) | mat("pine", color=(0.2,0.42,0.26), roughness=0.9)
+c3 = cone(1.05,0.15,1.8,segs=10) | move(0,0,4.35) | rot(0,0,36) | mat("pine", color=(0.2,0.42,0.26), roughness=0.9)
+c4 = cone(0.72,0.0,2.0,segs=10) | move(0,0,5.4) | rot(0,0,54) | mat("pine", color=(0.2,0.42,0.26), roughness=0.9)

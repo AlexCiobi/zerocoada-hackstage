@@ -1,0 +1,22 @@
+{
+  "name": "zerocoada-sim",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "seed": "tsx src/seed.ts",
+    "fake": "tsx src/fake.ts",
+    "test": "tsx src/test-world.ts",
+    "typecheck": "tsc --noEmit",
+    "impact": "tsx src/impact.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,860 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gate-a",
+    "type": "gate",
+    "name": "Poarta A",
+    "zone": "entrance",
+    "servers": 8,
+    "service_sec": 20,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.61818,
+     43.9578522
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gate-b",
+    "type": "gate",
+    "name": "Poarta B",
+    "zone": "entrance",
+    "servers": 6,
+    "service_sec": 20,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6182898,
+     43.956785
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gate-c",
+    "type": "gate",
+    "name": "Poarta C",
+    "zone": "entrance",
+    "servers": 4,
+    "service_sec": 20,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6182349,
+     43.958959
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "station",
+    "type": "station",
+    "name": "Gara Costinești",
+    "zone": "entrance",
+    "servers": 1,
+    "service_sec": 0,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6361868,
+     43.9592432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "station-tabara",
+    "type": "station",
+    "name": "Gara Costinești Tabără",
+    "zone": "entrance",
+    "servers": 1,
+    "service_sec": 0,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6314784,
+     43.9473992
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bus-costinesti",
+    "type": "station",
+    "name": "Stația de autobuz Costinești",
+    "zone": "entrance",
+    "servers": 1,
+    "service_sec": 0,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6289789,
+     43.9487943
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bus-bifurcatie",
+    "type": "station",
+    "name": "Stația de autobuz Bifurcație DN39",
+    "zone": "entrance",
+    "servers": 1,
+    "service_sec": 0,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6035883,
+     43.952504
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "med-1",
+    "type": "medical",
+    "name": "Punct medical",
+    "zone": "entrance",
+    "servers": 3,
+    "service_sec": 300,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6193879,
+     43.9587218
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "topup-1",
+    "type": "topup",
+    "name": "Încărcare brățară 1",
+    "zone": "entrance",
+    "servers": 3,
+    "service_sec": 50,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6189761,
+     43.9574768
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "topup-2",
+    "type": "topup",
+    "name": "Încărcare brățară 2",
+    "zone": "entrance",
+    "servers": 2,
+    "service_sec": 50,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6190331,
+     43.9582687
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "food-1",
+    "type": "food",
+    "name": "Mâncare 1",
+    "zone": "food",
+    "servers": 3,
+    "service_sec": 45,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.620541,
+     43.9576743
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "food-2",
+    "type": "food",
+    "name": "Mâncare 2",
+    "zone": "food",
+    "servers": 3,
+    "service_sec": 75,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6212548,
+     43.9577337
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "food-3",
+    "type": "food",
+    "name": "Mâncare 3",
+    "zone": "food",
+    "servers": 2,
+    "service_sec": 70,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6204312,
+     43.9571605
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "food-4",
+    "type": "food",
+    "name": "Mâncare 4",
+    "zone": "food",
+    "servers": 2,
+    "service_sec": 50,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.62114,
+     43.9571147
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bar-6",
+    "type": "bar",
+    "name": "Bar 6",
+    "zone": "food",
+    "servers": 3,
+    "service_sec": 40,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6217764,
+     43.9583068
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "water-3",
+    "type": "water",
+    "name": "Apă gratuită 3",
+    "zone": "food",
+    "servers": 3,
+    "service_sec": 30,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6208703,
+     43.9581289
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wc-4",
+    "type": "wc",
+    "name": "Toaletă 4",
+    "zone": "food",
+    "servers": 6,
+    "service_sec": 120,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6198546,
+     43.9567652
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "stage-main",
+    "type": "stage",
+    "name": "Scena principală",
+    "zone": "main",
+    "servers": 1,
+    "service_sec": 0,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6241608,
+     43.9589264
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bar-1",
+    "type": "bar",
+    "name": "Bar 1",
+    "zone": "main",
+    "servers": 6,
+    "service_sec": 35,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6225451,
+     43.9597099
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bar-2",
+    "type": "bar",
+    "name": "Bar 2",
+    "zone": "main",
+    "servers": 5,
+    "service_sec": 35,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6226525,
+     43.9582664
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bar-3",
+    "type": "bar",
+    "name": "Bar 3",
+    "zone": "main",
+    "servers": 3,
+    "service_sec": 40,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6251257,
+     43.9598484
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wc-1",
+    "type": "wc",
+    "name": "Toaletă 1",
+    "zone": "main",
+    "servers": 12,
+    "service_sec": 120,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6217764,
+     43.9596704
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wc-2",
+    "type": "wc",
+    "name": "Toaletă 2",
+    "zone": "main",
+    "servers": 10,
+    "service_sec": 120,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6253453,
+     43.9583068
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "water-1",
+    "type": "water",
+    "name": "Apă gratuită 1",
+    "zone": "main",
+    "servers": 4,
+    "service_sec": 30,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.622298,
+     43.9590182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "stage-2",
+    "type": "stage",
+    "name": "Scena 2",
+    "zone": "stage2",
+    "servers": 1,
+    "service_sec": 0,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6240825,
+     43.9565874
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bar-4",
+    "type": "bar",
+    "name": "Bar 4",
+    "zone": "stage2",
+    "servers": 3,
+    "service_sec": 40,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6226549,
+     43.9560322
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bar-5",
+    "type": "bar",
+    "name": "Bar 5",
+    "zone": "stage2",
+    "servers": 2,
+    "service_sec": 40,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6251299,
+     43.9570975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wc-3",
+    "type": "wc",
+    "name": "Toaletă 3",
+    "zone": "stage2",
+    "servers": 8,
+    "service_sec": 120,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6220509,
+     43.9564491
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "water-2",
+    "type": "water",
+    "name": "Apă gratuită 2",
+    "zone": "stage2",
+    "servers": 3,
+    "service_sec": 30,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6232863,
+     43.9571408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "stage-3",
+    "type": "stage",
+    "name": "Scena Plajă",
+    "zone": "stage2",
+    "servers": 1,
+    "service_sec": 0,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6269651,
+     43.9578522
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bar-7",
+    "type": "bar",
+    "name": "Bar 7",
+    "zone": "stage2",
+    "servers": 4,
+    "service_sec": 35,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6262101,
+     43.9587021
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bar-8",
+    "type": "bar",
+    "name": "Bar 8",
+    "zone": "stage2",
+    "servers": 3,
+    "service_sec": 40,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6262788,
+     43.9569827
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "food-5",
+    "type": "food",
+    "name": "Mâncare 5",
+    "zone": "stage2",
+    "servers": 3,
+    "service_sec": 55,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6257022,
+     43.9573186
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wc-5",
+    "type": "wc",
+    "name": "Toaletă 5",
+    "zone": "stage2",
+    "servers": 8,
+    "service_sec": 120,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6259493,
+     43.9564886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "water-4",
+    "type": "water",
+    "name": "Apă gratuită 4",
+    "zone": "stage2",
+    "servers": 3,
+    "service_sec": 30,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6257022,
+     43.9584056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "topup-3",
+    "type": "topup",
+    "name": "Încărcare brățară 3",
+    "zone": "main",
+    "servers": 2,
+    "service_sec": 50,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6253179,
+     43.958959
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "med-2",
+    "type": "medical",
+    "name": "Punct medical 2",
+    "zone": "stage2",
+    "servers": 2,
+    "service_sec": 300,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6276514,
+     43.9590182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bar-9",
+    "type": "bar",
+    "name": "Bar 9",
+    "zone": "main",
+    "servers": 4,
+    "service_sec": 35,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6235256,
+     43.9600713
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wc-6",
+    "type": "wc",
+    "name": "Toaletă 6",
+    "zone": "main",
+    "servers": 8,
+    "service_sec": 120,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6242198,
+     43.9603622
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "food-6",
+    "type": "food",
+    "name": "Mâncare 6",
+    "zone": "food",
+    "servers": 3,
+    "service_sec": 60,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6198546,
+     43.9584254
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "food-7",
+    "type": "food",
+    "name": "Mâncare 7",
+    "zone": "stage2",
+    "servers": 2,
+    "service_sec": 55,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6234236,
+     43.9559352
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "food-8",
+    "type": "food",
+    "name": "Mâncare 8",
+    "zone": "main",
+    "servers": 3,
+    "service_sec": 50,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6214195,
+     43.9588601
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bar-10",
+    "type": "bar",
+    "name": "Bar 10",
+    "zone": "food",
+    "servers": 3,
+    "service_sec": 40,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6196075,
+     43.9573545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wc-7",
+    "type": "wc",
+    "name": "Toaletă 7",
+    "zone": "entrance",
+    "servers": 6,
+    "service_sec": 120,
+    "covered": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6187565,
+     43.9595519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "water-5",
+    "type": "water",
+    "name": "Apă gratuită 5",
+    "zone": "food",
+    "servers": 3,
+    "service_sec": 30,
+    "covered": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6213646,
+     43.956627
+    ]
+   }
+  }
+ ]
+}

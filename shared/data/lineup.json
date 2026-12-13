@@ -1,0 +1,128 @@
+[
+  {
+    "id": "stage-2-0",
+    "stage_id": "stage-2",
+    "artist": "Sunset Tapes (DJ)",
+    "starts_at": "2027-07-10T17:00:00+03:00",
+    "ends_at": "2027-07-10T18:45:00+03:00"
+  },
+  {
+    "id": "stage-main-0",
+    "stage_id": "stage-main",
+    "artist": "Golden Hour Club",
+    "starts_at": "2027-07-10T18:45:00+03:00",
+    "ends_at": "2027-07-10T19:45:00+03:00"
+  },
+  {
+    "id": "stage-2-01",
+    "stage_id": "stage-2",
+    "artist": "Low Tide Collective",
+    "starts_at": "2027-07-10T19:00:00+03:00",
+    "ends_at": "2027-07-10T20:15:00+03:00"
+  },
+  {
+    "id": "stage-main-1",
+    "stage_id": "stage-main",
+    "artist": "Neon Tide",
+    "starts_at": "2027-07-10T20:00:00+03:00",
+    "ends_at": "2027-07-10T21:00:00+03:00"
+  },
+  {
+    "id": "stage-main-2",
+    "stage_id": "stage-main",
+    "artist": "Lumen Drive",
+    "starts_at": "2027-07-10T21:15:00+03:00",
+    "ends_at": "2027-07-10T22:30:00+03:00"
+  },
+  {
+    "id": "stage-main-3",
+    "stage_id": "stage-main",
+    "artist": "Salt & Static",
+    "starts_at": "2027-07-10T22:45:00+03:00",
+    "ends_at": "2027-07-11T00:00:00+03:00"
+  },
+  {
+    "id": "stage-main-4",
+    "stage_id": "stage-main",
+    "artist": "AURORA BLOC",
+    "starts_at": "2027-07-11T00:30:00+03:00",
+    "ends_at": "2027-07-11T02:00:00+03:00"
+  },
+  {
+    "id": "stage-main-5",
+    "stage_id": "stage-main",
+    "artist": "Midnight Ferry DJ set",
+    "starts_at": "2027-07-11T02:15:00+03:00",
+    "ends_at": "2027-07-11T04:00:00+03:00"
+  },
+  {
+    "id": "stage-2-1",
+    "stage_id": "stage-2",
+    "artist": "Velvet Tram",
+    "starts_at": "2027-07-10T20:30:00+03:00",
+    "ends_at": "2027-07-10T21:30:00+03:00"
+  },
+  {
+    "id": "stage-2-2",
+    "stage_id": "stage-2",
+    "artist": "Coral Echo",
+    "starts_at": "2027-07-10T21:45:00+03:00",
+    "ends_at": "2027-07-10T23:00:00+03:00"
+  },
+  {
+    "id": "stage-2-3",
+    "stage_id": "stage-2",
+    "artist": "Paper Satellites",
+    "starts_at": "2027-07-10T23:15:00+03:00",
+    "ends_at": "2027-07-11T00:30:00+03:00"
+  },
+  {
+    "id": "stage-2-4",
+    "stage_id": "stage-2",
+    "artist": "Night Swim",
+    "starts_at": "2027-07-11T00:45:00+03:00",
+    "ends_at": "2027-07-11T02:15:00+03:00"
+  },
+  {
+    "id": "stage-2-5",
+    "stage_id": "stage-2",
+    "artist": "Dune Radio",
+    "starts_at": "2027-07-11T02:30:00+03:00",
+    "ends_at": "2027-07-11T04:00:00+03:00"
+  },
+  {
+    "id": "stage-3-0",
+    "stage_id": "stage-3",
+    "artist": "Saltwater Dub",
+    "starts_at": "2027-07-10T19:30:00+03:00",
+    "ends_at": "2027-07-10T21:00:00+03:00"
+  },
+  {
+    "id": "stage-3-1",
+    "stage_id": "stage-3",
+    "artist": "Lighthouse Static",
+    "starts_at": "2027-07-10T21:15:00+03:00",
+    "ends_at": "2027-07-10T22:45:00+03:00"
+  },
+  {
+    "id": "stage-3-2",
+    "stage_id": "stage-3",
+    "artist": "Mareea (live)",
+    "starts_at": "2027-07-10T23:00:00+03:00",
+    "ends_at": "2027-07-11T00:30:00+03:00"
+  },
+  {
+    "id": "stage-3-3",
+    "stage_id": "stage-3",
+    "artist": "Pebble Machine",
+    "starts_at": "2027-07-11T00:45:00+03:00",
+    "ends_at": "2027-07-11T02:30:00+03:00"
+  },
+  {
+    "id": "stage-3-4",
+    "stage_id": "stage-3",
+    "artist": "Sunrise Protocol",
+    "starts_at": "2027-07-11T02:45:00+03:00",
+    "ends_at": "2027-07-11T05:00:00+03:00"
+  }
+]

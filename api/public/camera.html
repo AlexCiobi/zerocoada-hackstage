@@ -1,0 +1,89 @@
+<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#05060B">
+<title>ZeroCoadă cameră</title>
+<!-- Camera de la coadă: numără oamenii din zona cozii direct pe telefon (MediaPipe în browser: persoane + fețe) și trimite DOAR numărul. Nicio imagine nu pleacă de pe dispozitiv. -->
+<style>
+:root{--bg:#05060B;--glass:rgba(255,255,255,.08);--edge:rgba(255,255,255,.14);--hi:rgba(255,255,255,.28);--t:#F7F7FA;--m:rgba(235,235,245,.6);--lime:#C8FF3D;--violet:#8E6BFF;--ok:#3DFFA2;--mid:#FFC93D;--bad:#FF5C5C;--f:-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--t);font-family:var(--f);-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:16px;display:grid;gap:14px}
+.glass{background:var(--glass);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);border:1px solid var(--edge);box-shadow:inset 0 1px 0 var(--hi);border-radius:24px}
+h1{margin:4px 0 0;font-size:30px;font-weight:800;letter-spacing:-.8px}h1 span{color:var(--lime)}
+.sub{color:var(--m);font-size:14px;margin-top:4px}
+.stage{position:relative;border-radius:24px;overflow:hidden;background:#000;aspect-ratio:4/3;touch-action:none}
+video,canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hint{position:absolute;left:12px;bottom:12px;font-size:12px;padding:6px 10px;border-radius:999px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{padding:14px}.lab{font-size:11px;font-weight:600;letter-spacing:.6px;color:var(--m);text-transform:uppercase}
+.big{font-size:44px;font-weight:800;letter-spacing:-1.5px;line-height:1.1;font-variant-numeric:tabular-nums}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;padding:12px;align-items:center}
+select,button{height:46px;border-radius:999px;border:1px solid var(--edge);background:rgba(255,255,255,.08);color:var(--t);font:600 15px var(--f);padding:0 16px}
+button.on{background:var(--lime);color:#0B0D05;border:0}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--m)}.live .dot{background:var(--ok);box-shadow:0 0 10px var(--ok)}
+.log{font-size:12px;color:var(--m);padding:0 4px}
+</style></head><body><div class="wrap">
+<div><h1>Zero<span>Coadă</span> · cameră</h1><div class="sub">Pune telefonul deasupra cozii. Trage cu degetul un dreptunghi peste zona cozii. Se trimite doar numărul de oameni, nu imaginea.</div></div>
+<div class="stage" id="stage"><video id="v" playsinline muted autoplay></video><canvas id="c"></canvas><div class="hint glass" id="hint">Se încarcă modelul…</div></div>
+<div class="stats"><div class="stat glass"><div class="lab">Oameni la coadă</div><div class="big" id="n">–</div></div><div class="stat glass"><div class="lab">Așteptare</div><div class="big" id="w">–</div></div><div class="stat glass"><div class="lab">Trimis</div><div class="big" id="s" style="font-size:22px;margin-top:12px">–</div></div></div>
+<div class="ctrl glass"><select id="place"><option value="">Alege locul…</option></select><button id="flip">↺ Cameră</button><button id="crowd" class="on">Mod mulțime</button><button id="go"><span class="dot"></span>Pornește</button></div>
+<div class="log" id="log"></div>
+</div>
+<script type="module">
+import { FilesetResolver, ObjectDetector, FaceDetector } from 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs'
+const SB='https://YOUR-PROJECT.supabase.co',ANON='YOUR_SUPABASE_ANON_KEY';
+const v=document.getElementById('v'),c=document.getElementById('c'),x=c.getContext('2d'),$=id=>document.getElementById(id);
+let det,face,facing='environment',zone={x:.02,y:.02,w:.96,h:.96},live=false,hist=[],last=0,drag=null,stream,crowd=true,busy=false;
+fetch(SB+'/rest/v1/places?select=id,name,type&type=in.(bar,food,wc,water,topup,gate)&order=id',{headers:{apikey:ANON,Authorization:'Bearer '+ANON}}).then(r=>r.json()).then(p=>p.forEach(o=>$('place').add(new Option(o.name+' ('+o.id+')',o.id)))).catch(()=>{});
+async function cam(){stream?.getTracks().forEach(t=>t.stop());stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:facing,width:{ideal:1280}},audio:false});v.srcObject=stream;await v.play()}
+const pt=e=>{const r=c.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height}};
+c.addEventListener('pointerdown',e=>{drag=pt(e);c.setPointerCapture(e.pointerId)});
+c.addEventListener('pointermove',e=>{if(!drag)return;const p=pt(e);zone={x:Math.min(drag.x,p.x),y:Math.min(drag.y,p.y),w:Math.abs(p.x-drag.x),h:Math.abs(p.y-drag.y)}});
+c.addEventListener('pointerup',()=>{drag=null;if(zone.w<.05||zone.h<.05)zone={x:.02,y:.02,w:.96,h:.96}});
+
+// Bucăți de imagine: întreaga, 3x2 mărită, 4x2 pe partea de sus (oamenii din spate sunt mici) mărită mai tare.
+const tile=document.createElement('canvas'),tx=tile.getContext('2d',{willReadFrequently:false});
+function tiles(W,H){const out=[{sx:0,sy:0,sw:W,sh:H,z:1}];if(!crowd)return out;
+  {const C=3,R=2,tw=W/C,th=H/R,ov=.2;for(let r=0;r<R;r++)for(let k=0;k<C;k++){const sx=Math.max(0,k*tw-tw*ov),sy=Math.max(0,r*th-th*ov);out.push({sx,sy,sw:Math.min(W-sx,tw*(1+2*ov)),sh:Math.min(H-sy,th*(1+2*ov)),z:1.5})}}
+  // nivel fin: pătrate mici peste zona cozii, mărite ~3x (capetele de 15-20 px din spate)
+  const zx=zone.x*W,zy=zone.y*H,zw=zone.w*W,zh=zone.h*H,side=H/3.4,step=side*.75;
+  for(let y=zy;y<zy+zh-side*.3;y+=step)for(let x0=zx;x0<zx+zw-side*.3;x0+=step)out.push({sx:x0,sy:y,sw:Math.min(side,W-x0),sh:Math.min(side,H-y),z:2.9});
+  return out}
+// Estimare cu corecție pentru ce nu se vede: oamenii mici (departe) sunt găsiți doar parțial.
+// Fiecare detecție contează 1/recall(înălțime), apoi dăm un interval, nu o cifră exactă.
+const recall=(h,H)=>{const r=h/H*720;return Math.min(.95,Math.max(.25,.25+(r-18)*(.7/72)))};
+const nice=n=>n<20?Math.round(n):n<100?Math.round(n/5)*5:Math.round(n/10)*10;
+function estimate(list,H){let e=0;for(const p of list)e+=1/recall(p.b[3],H);const lo=Math.max(list.length,e*.85),hi=e*1.2;return{mid:Math.round((lo+hi)/2),lo:nice(lo),hi:nice(hi)}}
+const iou=(p,q)=>{const[x1,y1,w1,h1]=p,[x2,y2,w2,h2]=q,iw=Math.max(0,Math.min(x1+w1,x2+w2)-Math.max(x1,x2)),ih=Math.max(0,Math.min(y1+h1,y2+h2)-Math.max(y1,y2)),i=iw*ih;return{u:i/(w1*h1+w2*h2-i),m:i/Math.min(w1*h1,w2*h2)}};
+const nms=(a,t=.4,m=.65)=>{a.sort((p,q)=>q.s-p.s);const k=[];for(const p of a)if(!k.some(q=>{const r=iou(p.b,q.b);return r.u>t||r.m>m}))k.push(p);return k};
+function detectAll(W,H){const people=[],faces=[];
+  for(const t of tiles(W,H)){tile.width=Math.round(t.sw*t.z);tile.height=Math.round(t.sh*t.z);tx.drawImage(v,t.sx,t.sy,t.sw,t.sh,0,0,tile.width,tile.height);const f=t.sw/tile.width;
+    for(const d of det.detect(tile).detections){const bb=d.boundingBox;people.push({b:[t.sx+bb.originX*f,t.sy+bb.originY*f,bb.width*f,bb.height*f],s:d.categories[0].score})}
+    if(face)for(const d of face.detect(tile).detections){const bb=d.boundingBox;faces.push({b:[t.sx+bb.originX*f,t.sy+bb.originY*f,bb.width*f,bb.height*f],s:d.categories[0].score})}}
+  const P=nms(people.filter(p=>!(p.b[2]*p.b[3]>W*H*.12&&p.s<.6))),F=nms(faces,.3,.5);
+  // O față care nu e în nicio persoană = un om din care se vede doar capul (cazul clasic la coadă).
+  const extra=F.filter(fc=>{const cx=fc.b[0]+fc.b[2]/2,cy=fc.b[1]+fc.b[3]/2;return !P.some(p=>cx>p.b[0]&&cx<p.b[0]+p.b[2]&&cy>p.b[1]&&cy<p.b[1]+p.b[3]*.6)});
+  return{P,extra}}
+function loop(){
+  if(v.readyState>=2&&det&&!busy){busy=true;
+    const W=v.videoWidth,H=v.videoHeight,{P,extra}=detectAll(W,H);c.width=W;c.height=H;
+    const seen=[];x.lineWidth=Math.max(2,W/360);const inZ=b=>{const cx=(b[0]+b[2]/2)/W,cy=(b[1]+b[3]/2)/H;return cx>zone.x&&cx<zone.x+zone.w&&cy>zone.y&&cy<zone.y+zone.h};
+    for(const p of P){const z=inZ(p.b);if(z)seen.push(p);x.strokeStyle=z?'#C8FF3D':'rgba(255,255,255,.35)';x.beginPath();x.roundRect(...p.b,8);x.stroke()}
+    for(const p of extra){const z=inZ(p.b);if(z)seen.push({b:[p.b[0],p.b[1],p.b[2],p.b[3]*3]});x.strokeStyle=z?'#3DFFA2':'rgba(255,255,255,.35)';x.beginPath();x.arc(p.b[0]+p.b[2]/2,p.b[1]+p.b[3]/2,Math.max(p.b[2],p.b[3])*.6,0,7);x.stroke()}
+    x.setLineDash([12,8]);x.strokeStyle='#8E6BFF';x.lineWidth=Math.max(3,W/260);x.strokeRect(zone.x*W,zone.y*H,zone.w*W,zone.h*H);x.setLineDash([]);
+    const est=estimate(seen,H);hist.push(est);if(hist.length>5)hist.shift();const avg=k=>Math.round(hist.reduce((a,b)=>a+b[k],0)/hist.length);const m=avg('mid');
+    $('n').innerHTML=seen.length<8?String(seen.length):`~${nice(m)}<span style="font-size:16px;font-weight:600;color:var(--m);letter-spacing:0;margin-left:8px">${nice(avg('lo'))}–${nice(avg('hi'))}</span>`;
+    $('hint').textContent=`văzuți ${seen.length} · estimat ${nice(avg('lo'))}–${nice(avg('hi'))}`;
+    if(live&&$('place').value&&Date.now()-last>3000){last=Date.now();
+      fetch('/api/sensor',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({place_id:$('place').value,people:m,lo:avg('lo'),hi:avg('hi'),source:'camera'})}).then(r=>r.json()).then(d=>{const w=d.wait_min;$('w').textContent=w+' min';$('w').style.color=w<5?'var(--ok)':w<=12?'var(--mid)':'var(--bad)';$('s').textContent=new Date().toLocaleTimeString('ro-RO')}).catch(e=>$('log').textContent='Eroare trimitere: '+e.message)}
+    busy=false}
+  requestAnimationFrame(loop)}
+$('go').onclick=()=>{if(!$('place').value){$('log').textContent='Alege întâi locul.';return}live=!live;$('go').classList.toggle('on',live);$('go').parentElement.classList.toggle('live',live);$('go').lastChild.textContent=live?'LIVE · oprește':'Pornește'};
+$('crowd').onclick=()=>{crowd=!crowd;$('crowd').classList.toggle('on',crowd)};
+$('flip').onclick=()=>{facing=facing==='environment'?'user':'environment';cam()};
+(async()=>{
+  try{await cam()}catch(e){$('hint').textContent='Nu am acces la cameră: '+e.message;return}
+  try{
+    const fs=await FilesetResolver.forVisionTasks('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm');
+    face=await FaceDetector.createFromOptions(fs,{baseOptions:{modelAssetPath:'https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/1/blaze_face_short_range.tflite',delegate:'GPU'},runningMode:'IMAGE',minDetectionConfidence:.35}).catch(()=>null);
+    $('hint').textContent='Se încarcă detectorul de persoane (12 MB)…';
+    det=await ObjectDetector.createFromOptions(fs,{baseOptions:{modelAssetPath:'https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite2/float16/1/efficientdet_lite2.tflite',delegate:'GPU'},runningMode:'IMAGE',scoreThreshold:.22,maxResults:100,categoryAllowlist:['person']});
+  }catch(e){$('hint').textContent='Nu s-a încărcat modelul: '+e.message;return}
+  loop()})();
+</script></body></html>

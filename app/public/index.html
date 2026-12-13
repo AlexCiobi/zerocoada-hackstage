@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <!-- interactive-widget: pe Android tastatura micșorează pagina, deci câmpul de scris și butoanele de jos rămân deasupra ei (ca într-o aplicație iOS) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <!-- deschisă de pe ecranul principal, aplicația pornește fără bara browserului -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="ZeroCoadă" />
+    <link rel="apple-touch-icon" href="/icon.png" />
+    <title>ZeroCoadă</title>
+    <style id="expo-reset">
+      html, body { height: 100%; background: #050605; }
+      body { overflow: hidden; }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+  </head>
+  <body>
+    <noscript>Aplicația are nevoie de JavaScript.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

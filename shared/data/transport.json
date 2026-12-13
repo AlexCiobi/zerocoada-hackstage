@@ -1,0 +1,4202 @@
+[
+  {
+    "id": "bus-direct-aeroport-2205-aeroport-otopeni-39",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-10T22:05:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T02:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-2205-aeroport-baneasa-80",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-10T22:05:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T03:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8371-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-10T22:23:00+03:00",
+    "from_place_id": "station",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8371",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-10T22:26:00+03:00"
+      },
+      {
+        "name": "Pescăruș",
+        "slug": "pescarus",
+        "arrives_at": "2027-07-10T22:34:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-10T22:42:00+03:00"
+      },
+      {
+        "name": "Neptun",
+        "slug": "neptun",
+        "arrives_at": "2027-07-10T22:46:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-10T22:55:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8371-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-10T22:27:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8371",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Pescăruș",
+        "slug": "pescarus",
+        "arrives_at": "2027-07-10T22:34:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-10T22:42:00+03:00"
+      },
+      {
+        "name": "Neptun",
+        "slug": "neptun",
+        "arrives_at": "2027-07-10T22:46:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-10T22:55:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-2230-aeroport-otopeni-40",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-10T22:30:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T02:00:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-2230-aeroport-baneasa-81",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-10T22:30:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T02:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-2335-aeroport-otopeni-41",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-10T23:35:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T03:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-2335-aeroport-baneasa-82",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-10T23:35:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T04:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-2338-aeroport-otopeni-42",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-10T23:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T03:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-2338-aeroport-baneasa-83",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-10T23:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T04:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-2350-aeroport-otopeni-43",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-10T23:50:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T03:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-2350-aeroport-baneasa-84",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-10T23:50:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T04:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-simpa-trans-0000-aeroport-otopeni-0",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T00:00:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Simpa Trans",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T04:00:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0000-aeroport-otopeni-1",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T00:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T03:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0000-aeroport-baneasa-44",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T00:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T04:24:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8881-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T00:09:00+03:00",
+    "from_place_id": "station",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8881",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T00:12:00+03:00"
+      },
+      {
+        "name": "Pescăruș",
+        "slug": "pescarus",
+        "arrives_at": "2027-07-11T00:19:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T00:27:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T00:39:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8881-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T00:13:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8881",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Pescăruș",
+        "slug": "pescarus",
+        "arrives_at": "2027-07-11T00:19:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T00:27:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T00:39:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-0105-aeroport-otopeni-2",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T01:05:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T05:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-0105-aeroport-baneasa-45",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T01:05:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T06:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0108-aeroport-otopeni-3",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T01:08:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T05:01:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0108-aeroport-baneasa-46",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T01:08:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T05:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0130-aeroport-otopeni-4",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T01:30:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T05:00:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0130-aeroport-baneasa-47",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T01:30:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T05:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-0150-aeroport-otopeni-5",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T01:50:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T05:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-0150-aeroport-baneasa-48",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T01:50:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T06:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8882-tabara",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T02:01:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8882",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Costinești",
+        "slug": "costinesti",
+        "arrives_at": "2027-07-11T02:04:00+03:00"
+      },
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T02:15:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T02:23:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T02:31:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T02:41:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T03:02:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8882-costinesti",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T02:08:00+03:00",
+    "from_place_id": "station",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8882",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T02:15:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T02:23:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T02:31:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T02:41:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T03:02:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0208-aeroport-otopeni-6",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T02:08:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T06:00:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0208-aeroport-baneasa-49",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T02:08:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T06:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8883-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T02:10:00+03:00",
+    "from_place_id": "station",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8883",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T02:13:00+03:00"
+      },
+      {
+        "name": "Pescăruș",
+        "slug": "pescarus",
+        "arrives_at": "2027-07-11T02:20:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T02:28:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T02:40:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8883-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T02:14:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8883",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Pescăruș",
+        "slug": "pescarus",
+        "arrives_at": "2027-07-11T02:20:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T02:28:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T02:40:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-0235-aeroport-otopeni-7",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T02:35:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T06:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-0235-aeroport-baneasa-50",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T02:35:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T07:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0300-aeroport-otopeni-8",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T03:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T06:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0300-aeroport-baneasa-51",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T03:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T07:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0300",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T03:00:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T03:08:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "bus-kirvad-tour-0308-aeroport-otopeni-9",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T03:08:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T07:01:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0308-aeroport-baneasa-52",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T03:08:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T07:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0315",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T03:15:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T03:23:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "bus-metropolitan-airport-0320-aeroport-otopeni-10",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T03:20:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T07:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-0320-aeroport-baneasa-53",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T03:20:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T07:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0330",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T03:30:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T03:38:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "tr-r-8884-tabara",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T03:33:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8884",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Costinești",
+        "slug": "costinesti",
+        "arrives_at": "2027-07-11T03:36:00+03:00"
+      },
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T03:47:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T03:55:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T04:03:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T04:13:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T04:34:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8884-costinesti",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T03:40:00+03:00",
+    "from_place_id": "station",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8884",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T03:47:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T03:55:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T04:03:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T04:13:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T04:34:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0345",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T03:45:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T03:53:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "shuttle-gara-0400",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T04:00:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T04:08:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "shuttle-gara-0415",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T04:15:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T04:23:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "bus-alt-transport-persoane-0430-aeroport-otopeni-11",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T04:30:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T08:00:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0430-aeroport-baneasa-54",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T04:30:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T08:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0430",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T04:30:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T04:38:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "bus-direct-aeroport-0435-aeroport-otopeni-12",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T04:35:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T08:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-0435-aeroport-baneasa-55",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T04:35:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T09:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0438-aeroport-otopeni-13",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T04:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T08:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0438-aeroport-baneasa-56",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T04:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T09:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0445",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T04:45:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T04:53:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "tr-r-8800-tabara",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T04:49:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8800",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Costinești",
+        "slug": "costinesti",
+        "arrives_at": "2027-07-11T04:52:00+03:00"
+      },
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T05:01:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T05:09:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T05:21:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T05:32:00+03:00"
+      },
+      {
+        "name": "Agigea Nord",
+        "slug": "agigea-nord",
+        "arrives_at": "2027-07-11T05:43:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T05:56:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8800-costinesti",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T04:54:00+03:00",
+    "from_place_id": "station",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8800",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T05:01:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T05:09:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T05:21:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T05:32:00+03:00"
+      },
+      {
+        "name": "Agigea Nord",
+        "slug": "agigea-nord",
+        "arrives_at": "2027-07-11T05:43:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T05:56:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0500",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T05:00:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T05:08:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "shuttle-gara-0515",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T05:15:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T05:23:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "bus-metropolitan-airport-0520-aeroport-otopeni-14",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T05:20:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T09:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-0520-aeroport-baneasa-57",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T05:20:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T09:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8370-tabara",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T05:23:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8370",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Costinești",
+        "slug": "costinesti",
+        "arrives_at": "2027-07-11T05:26:00+03:00"
+      },
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T05:41:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T05:49:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T05:58:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T06:14:00+03:00"
+      },
+      {
+        "name": "Agigea Nord",
+        "slug": "agigea-nord",
+        "arrives_at": "2027-07-11T06:29:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T06:41:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-0530-constanta-gara-85",
+    "mode": "bus",
+    "destination": "Constanța Gară",
+    "departs_at": "2027-07-11T05:30:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 50,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Constanța",
+    "operator": "Metropolitan",
+    "from_stop": "Costinești, stația Costinești",
+    "stops": [
+      {
+        "name": "Constanța Gară",
+        "slug": "constanta-gara",
+        "arrives_at": "2027-07-11T06:15:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Constanta",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0530",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T05:30:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T05:38:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "tr-ir-n-1952-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T05:32:00+03:00",
+    "from_place_id": "station",
+    "capacity": 980,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR-N 1952",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T05:35:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T05:49:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T06:02:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8370-costinesti",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T05:34:00+03:00",
+    "from_place_id": "station",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8370",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T05:41:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T05:49:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T05:58:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T06:14:00+03:00"
+      },
+      {
+        "name": "Agigea Nord",
+        "slug": "agigea-nord",
+        "arrives_at": "2027-07-11T06:29:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T06:41:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-n-1952-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T05:37:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 980,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR-N 1952",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T05:49:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T06:02:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-simpa-trans-0545-aeroport-otopeni-15",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T05:45:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Simpa Trans",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T09:00:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0545",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T05:45:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T05:53:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "bus-alt-transport-persoane-0600-aeroport-otopeni-16",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T06:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T09:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0600-aeroport-baneasa-58",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T06:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T10:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0600",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T06:00:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T06:08:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "bus-metropolitan-0605-constanta-gara-86",
+    "mode": "bus",
+    "destination": "Constanța Gară",
+    "departs_at": "2027-07-11T06:05:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 50,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Constanța",
+    "operator": "Metropolitan",
+    "from_stop": "Costinești, stația Costinești",
+    "stops": [
+      {
+        "name": "Constanța Gară",
+        "slug": "constanta-gara",
+        "arrives_at": "2027-07-11T06:50:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Constanta",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0608-aeroport-otopeni-17",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T06:08:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T10:01:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0608-aeroport-baneasa-59",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T06:08:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T10:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0615",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T06:15:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T06:23:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "bus-metropolitan-airport-0620-aeroport-otopeni-18",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T06:20:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T10:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-0620-aeroport-baneasa-60",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T06:20:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T10:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-1912-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T06:28:00+03:00",
+    "from_place_id": "station",
+    "capacity": 420,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR 1912",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T06:31:00+03:00"
+      },
+      {
+        "name": "Pescăruș",
+        "slug": "pescarus",
+        "arrives_at": "2027-07-11T06:39:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T06:46:00+03:00"
+      },
+      {
+        "name": "Neptun",
+        "slug": "neptun",
+        "arrives_at": "2027-07-11T06:52:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T07:01:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0630",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T06:30:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T06:38:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "tr-ir-1912-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T06:33:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 420,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR 1912",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Pescăruș",
+        "slug": "pescarus",
+        "arrives_at": "2027-07-11T06:39:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T06:46:00+03:00"
+      },
+      {
+        "name": "Neptun",
+        "slug": "neptun",
+        "arrives_at": "2027-07-11T06:52:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T07:01:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-0635-aeroport-otopeni-19",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T06:35:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T10:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-0635-aeroport-baneasa-61",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T06:35:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T11:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0645",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T06:45:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T06:53:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "tr-ir-n-1962-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T06:54:00+03:00",
+    "from_place_id": "station",
+    "capacity": 420,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR-N 1962",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T06:57:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T07:12:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T07:27:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-n-1962-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T07:00:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 420,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR-N 1962",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T07:12:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T07:27:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0700-aeroport-otopeni-20",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T07:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T10:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0700-aeroport-baneasa-62",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T07:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T11:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "shuttle-gara-0700",
+    "mode": "shuttle",
+    "destination": "gara",
+    "departs_at": "2027-07-11T07:00:00+03:00",
+    "from_place_id": "gate-a",
+    "capacity": 40,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Navetă festival",
+    "operator": "ZeroCoadă (demo)",
+    "from_stop": "Poarta A",
+    "stops": [
+      {
+        "name": "Gara Costinești",
+        "slug": "gara-costinesti",
+        "arrives_at": "2027-07-11T07:08:00+03:00"
+      }
+    ],
+    "source_url": null,
+    "is_demo": true,
+    "schedule_date": null,
+    "capacity_estimated": false
+  },
+  {
+    "id": "bus-metropolitan-0705-constanta-gara-87",
+    "mode": "bus",
+    "destination": "Constanța Gară",
+    "departs_at": "2027-07-11T07:05:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 50,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Constanța",
+    "operator": "Metropolitan",
+    "from_stop": "Costinești, stația Costinești",
+    "stops": [
+      {
+        "name": "Constanța Gară",
+        "slug": "constanta-gara",
+        "arrives_at": "2027-07-11T07:50:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Constanta",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0708-aeroport-otopeni-21",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T07:08:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T11:01:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0708-aeroport-baneasa-63",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T07:08:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T11:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-horas-0715-mangalia-gara-93",
+    "mode": "bus",
+    "destination": "Mangalia Gară",
+    "departs_at": "2027-07-11T07:15:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 50,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Mangalia",
+    "operator": "Horas",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Mangalia Gară",
+        "slug": "mangalia-gara",
+        "arrives_at": "2027-07-11T07:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Mangalia",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8802-tabara",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T07:41:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8802",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Costinești",
+        "slug": "costinesti",
+        "arrives_at": "2027-07-11T07:44:00+03:00"
+      },
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T08:09:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T08:17:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T08:25:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T08:35:00+03:00"
+      },
+      {
+        "name": "Agigea Nord",
+        "slug": "agigea-nord",
+        "arrives_at": "2027-07-11T08:46:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T08:59:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-n-1992-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T07:48:00+03:00",
+    "from_place_id": "station",
+    "capacity": 1050,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR-N 1992",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T07:51:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T08:04:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T08:16:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-0750-aeroport-otopeni-22",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T07:50:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T11:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-0750-aeroport-baneasa-64",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T07:50:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T12:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-n-1992-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T07:52:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 1050,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR-N 1992",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T08:04:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T08:16:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0800-aeroport-otopeni-23",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T08:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T11:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0800-aeroport-baneasa-65",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T08:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T12:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8802-costinesti",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T08:02:00+03:00",
+    "from_place_id": "station",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8802",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T08:09:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T08:17:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T08:25:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T08:35:00+03:00"
+      },
+      {
+        "name": "Agigea Nord",
+        "slug": "agigea-nord",
+        "arrives_at": "2027-07-11T08:46:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T08:59:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-0805-aeroport-otopeni-24",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T08:05:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T12:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-0805-aeroport-baneasa-66",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T08:05:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T13:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-0805-constanta-gara-88",
+    "mode": "bus",
+    "destination": "Constanța Gară",
+    "departs_at": "2027-07-11T08:05:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 50,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Constanța",
+    "operator": "Metropolitan",
+    "from_stop": "Costinești, stația Costinești",
+    "stops": [
+      {
+        "name": "Constanța Gară",
+        "slug": "constanta-gara",
+        "arrives_at": "2027-07-11T08:50:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Constanta",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-n-1941-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T08:08:00+03:00",
+    "from_place_id": "station",
+    "capacity": 700,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR-N 1941",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T08:11:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T08:26:00+03:00"
+      },
+      {
+        "name": "Neptun",
+        "slug": "neptun",
+        "arrives_at": "2027-07-11T08:33:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T08:43:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-lyk-0810-constanta-autogara-s-89",
+    "mode": "bus",
+    "destination": "Constanța Autogara Sud",
+    "departs_at": "2027-07-11T08:10:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 50,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Constanța",
+    "operator": "LYK",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Constanța Autogara Sud",
+        "slug": "constanta-autogara-sud",
+        "arrives_at": "2027-07-11T08:55:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Constanta",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-n-1941-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T08:14:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 700,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR-N 1941",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T08:26:00+03:00"
+      },
+      {
+        "name": "Neptun",
+        "slug": "neptun",
+        "arrives_at": "2027-07-11T08:33:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T08:43:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0838-aeroport-otopeni-25",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T08:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T12:31:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0838-aeroport-baneasa-67",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T08:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T13:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8804-tabara",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T08:56:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8804",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Costinești",
+        "slug": "costinesti",
+        "arrives_at": "2027-07-11T08:59:00+03:00"
+      },
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T09:07:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T09:15:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T09:23:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T09:40:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T10:04:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8804-costinesti",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T09:00:00+03:00",
+    "from_place_id": "station",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8804",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T09:07:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T09:15:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T09:23:00+03:00"
+      },
+      {
+        "name": "Agigea Ecluză",
+        "slug": "agigea-ecluza",
+        "arrives_at": "2027-07-11T09:40:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T10:04:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0900-aeroport-otopeni-26",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T09:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T12:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-0900-aeroport-baneasa-68",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T09:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T13:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-0905-constanta-gara-90",
+    "mode": "bus",
+    "destination": "Constanța Gară",
+    "departs_at": "2027-07-11T09:05:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 50,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Constanța",
+    "operator": "Metropolitan",
+    "from_stop": "Costinești, stația Costinești",
+    "stops": [
+      {
+        "name": "Constanța Gară",
+        "slug": "constanta-gara",
+        "arrives_at": "2027-07-11T09:50:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Constanta",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-0920-aeroport-otopeni-27",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T09:20:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T13:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-0920-aeroport-baneasa-69",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T09:20:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T13:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-0935-aeroport-otopeni-28",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T09:35:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T13:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-0935-aeroport-baneasa-70",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T09:35:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T14:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0938-aeroport-otopeni-29",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T09:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T13:31:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-0938-aeroport-baneasa-71",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T09:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T14:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8806-tabara",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T09:46:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8806",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Costinești",
+        "slug": "costinesti",
+        "arrives_at": "2027-07-11T09:49:00+03:00"
+      },
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T10:22:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T10:30:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T10:38:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T11:06:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-1981-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T09:54:00+03:00",
+    "from_place_id": "station",
+    "capacity": 980,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR 1981",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T09:57:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T10:11:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T10:24:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-1981-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T09:59:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 980,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR 1981",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T10:11:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T10:24:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-1000-aeroport-otopeni-30",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T10:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T13:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-1000-aeroport-baneasa-72",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T10:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T14:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-1005-constanta-gara-91",
+    "mode": "bus",
+    "destination": "Constanța Gară",
+    "departs_at": "2027-07-11T10:05:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 50,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Constanța",
+    "operator": "Metropolitan",
+    "from_stop": "Costinești, stația Costinești",
+    "stops": [
+      {
+        "name": "Constanța Gară",
+        "slug": "constanta-gara",
+        "arrives_at": "2027-07-11T10:50:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Constanta",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-r-8806-costinesti",
+    "mode": "train",
+    "destination": "Constanța",
+    "departs_at": "2027-07-11T10:15:00+03:00",
+    "from_place_id": "station",
+    "capacity": 630,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "R 8806",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Tuzla",
+        "slug": "tuzla",
+        "arrives_at": "2027-07-11T10:22:00+03:00"
+      },
+      {
+        "name": "Eforie Sud",
+        "slug": "eforie-sud",
+        "arrives_at": "2027-07-11T10:30:00+03:00"
+      },
+      {
+        "name": "Eforie Nord",
+        "slug": "eforie-nord",
+        "arrives_at": "2027-07-11T10:38:00+03:00"
+      },
+      {
+        "name": "Constanța",
+        "slug": "constanta",
+        "arrives_at": "2027-07-11T11:06:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-11505-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T10:19:00+03:00",
+    "from_place_id": "station",
+    "capacity": 1050,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR 11505",
+    "operator": "Astra Trans Carpatic",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T10:22:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T10:33:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T10:45:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/1d057a43-3eaa-4fed-a349-4106f3ad0e49/resource/dbe2989c-cf24-428b-bc66-53d1390f0aa8/download/trenuri_2026-2027_astratranscarpatic.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-11505-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T10:24:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 1050,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR 11505",
+    "operator": "Astra Trans Carpatic",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T10:33:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T10:45:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/1d057a43-3eaa-4fed-a349-4106f3ad0e49/resource/dbe2989c-cf24-428b-bc66-53d1390f0aa8/download/trenuri_2026-2027_astratranscarpatic.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-1038-aeroport-otopeni-31",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T10:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T14:31:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-1038-aeroport-baneasa-73",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T10:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T15:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-simpa-trans-1045-aeroport-otopeni-32",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T10:45:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Simpa Trans",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T14:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-n-1922-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T10:49:00+03:00",
+    "from_place_id": "station",
+    "capacity": 420,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR-N 1922",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T10:52:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T11:06:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T11:19:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-n-1922-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T10:54:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 420,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR-N 1922",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T11:06:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T11:19:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-1100-aeroport-otopeni-33",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T11:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T14:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-1100-aeroport-baneasa-74",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T11:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T15:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-1105-aeroport-otopeni-34",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T11:05:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T15:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-direct-aeroport-1105-aeroport-baneasa-75",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T11:05:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Direct Aeroport",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T16:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-1105-constanta-gara-92",
+    "mode": "bus",
+    "destination": "Constanța Gară",
+    "departs_at": "2027-07-11T11:05:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 50,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Constanța",
+    "operator": "Metropolitan",
+    "from_stop": "Costinești, stația Costinești",
+    "stops": [
+      {
+        "name": "Constanța Gară",
+        "slug": "constanta-gara",
+        "arrives_at": "2027-07-11T11:50:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Constanta",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-1120-aeroport-otopeni-35",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T11:20:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T15:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-1120-aeroport-baneasa-76",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T11:20:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T15:44:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-1994-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T11:35:00+03:00",
+    "from_place_id": "station",
+    "capacity": 420,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR 1994",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T11:38:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T11:52:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T12:05:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-1138-aeroport-otopeni-36",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T11:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T15:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-kirvad-tour-1138-aeroport-baneasa-77",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T11:38:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Kirvad Tour",
+    "from_stop": "Costinești, intersecția Costinești",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T16:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-1994-tabara",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T11:40:00+03:00",
+    "from_place_id": "station-tabara",
+    "capacity": 420,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR 1994",
+    "operator": "CFR Călători",
+    "from_stop": "Costinești Tabără",
+    "stops": [
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T11:52:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T12:05:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/c4f71dbb-de39-49b2-b697-5b60a5f299a2/resource/60214b77-c825-4733-8c40-2582016ff9d0/download/trenuri-2026-2027_sntfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-1150-aeroport-otopeni-37",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T11:50:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T15:59:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-metropolitan-airport-1150-aeroport-baneasa-78",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T11:50:00+03:00",
+    "from_place_id": "bus-costinesti",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "Metropolitan Airport",
+    "from_stop": "Costinești, sensul giratoriu (lângă parcul de distracții)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T16:14:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "tr-ir-10083-costinesti",
+    "mode": "train",
+    "destination": "Mangalia",
+    "departs_at": "2027-07-11T11:59:00+03:00",
+    "from_place_id": "station",
+    "capacity": 980,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "IR 10083",
+    "operator": "Transferoviar Călători",
+    "from_stop": "Costinești",
+    "stops": [
+      {
+        "name": "Costinești Tabără",
+        "slug": "costinesti-tabara",
+        "arrives_at": "2027-07-11T12:02:00+03:00"
+      },
+      {
+        "name": "Neptun (haltă)",
+        "slug": "neptun-halta",
+        "arrives_at": "2027-07-11T12:12:00+03:00"
+      },
+      {
+        "name": "Neptun",
+        "slug": "neptun",
+        "arrives_at": "2027-07-11T12:18:00+03:00"
+      },
+      {
+        "name": "Mangalia",
+        "slug": "mangalia",
+        "arrives_at": "2027-07-11T12:35:00+03:00"
+      }
+    ],
+    "source_url": "https://data.gov.ro/dataset/9d4adc7b-d407-46c2-9003-5aa87cd16fb7/resource/016c8438-20ab-4301-b0e7-cf3875cf8b46/download/trenuri-2026-2027_tfc.xml",
+    "is_demo": false,
+    "schedule_date": "2026-12-13",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-1200-aeroport-otopeni-38",
+    "mode": "bus",
+    "destination": "Aeroport Otopeni",
+    "departs_at": "2027-07-11T12:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Otopeni",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Otopeni",
+        "slug": "aeroport-otopeni",
+        "arrives_at": "2027-07-11T15:30:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Otopeni",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  },
+  {
+    "id": "bus-alt-transport-persoane-1200-aeroport-baneasa-79",
+    "mode": "bus",
+    "destination": "Aeroport Băneasa",
+    "departs_at": "2027-07-11T12:00:00+03:00",
+    "from_place_id": "bus-bifurcatie",
+    "capacity": 20,
+    "booked": 0,
+    "expected_load": 0,
+    "line_no": "Costinești - Aeroport Băneasa",
+    "operator": "ALT Transport Persoane",
+    "from_stop": "Costinești, Bifurcație (DN39)",
+    "stops": [
+      {
+        "name": "Aeroport Băneasa",
+        "slug": "aeroport-baneasa",
+        "arrives_at": "2027-07-11T16:29:00+03:00"
+      }
+    ],
+    "source_url": "https://www.autogari.ro/Transport/Costinesti-Baneasa",
+    "is_demo": false,
+    "schedule_date": "2026-12-12",
+    "capacity_estimated": true
+  }
+]
