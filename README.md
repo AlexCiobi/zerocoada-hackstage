@@ -1,6 +1,6 @@
 # ZeroCoadă
 
-**HACKSTAGE 2026 · Team quantex · Table N79**
+**HACKSTAGE 2026 · Team quantex · Semifinalists**
 
 > **Why this repo is new:** during the hackathon all four of us worked in a private repo (272 commits from the whole team). This public repo is a clean copy of the final code from it, made at the end for the jury, without keys or internal notes.
 
@@ -20,7 +20,7 @@ The demo runs on a simulated festival day: 60,000 people, live queues, real trai
 ## What it does
 
 - **Fastest place for anything.** Search "beer" or "toilet": you get the place with the lowest total time (walk + queue when you arrive + preparation), with the route on the 3D map.
-- **AI chat with real data.** Ask "where's the shortest beer queue", "who's playing now", "how crowded is the main stage", "how do I get to Bucharest tonight". Most answers come straight from live data in under 3.5 s; the model (Qwen on our own GPU, Claude as fallback) handles the rest.
+- **AI chat with real data.** Ask "where's the shortest beer queue", "who's playing now", "how crowded is the main stage", "how do I get to Bucharest tonight". Most answers come straight from live data in under 3.5 s; the model (Qwen on our own GPU) handles the rest; if it is offline, the API answers straight from the data.
 - **Forecast.** The simulator runs the night ahead in about 2 s, so the app can answer "what will the bar queue be at 22:00" and the organizer sees the peak before it happens.
 - **Going home.** Real departures (trains, buses, shuttles), seat booking with a small deposit and anti-switching rules, taxi estimate with surge from the crowd leaving.
 - **Friends and meetups.** See friends on the map and pick a meeting point.
@@ -44,7 +44,7 @@ docs/       PLAN, CONTRACT (tables, endpoints, map messages), DESIGN
 scripts/    tunnel from the Vercel API to the local LLM (Ollama + Cloudflare)
 ```
 
-Stack: TypeScript, Expo, Next.js, MapLibre, three.js, Supabase (Postgres, RPC, Storage), Vercel, Qwen 3.8 27B on a local RTX 3090 through Ollama, Claude as fallback.
+Stack: TypeScript, Expo, Next.js, MapLibre, three.js, Supabase (Postgres, RPC, Storage), Vercel, Qwen 3.8 27B on a local RTX 3090 through Ollama.
 
 ## Run it locally
 
